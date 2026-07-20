@@ -4,9 +4,9 @@ An interactive **Propositional Logic Evaluator** built with Python and Streamlit
 
 ## 🔗 Live Demo
 
-> _Add your deployed app link here_
 
-**Live App:** [ ]
+
+**Live App:** [https://preposition-logic-evaluator.streamlit.app/]
 
 ## ✨ Features
 
